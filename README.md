@@ -1,3 +1,17 @@
-# BotArena deterministic bidding strategy
+# botarena-strategy
 
-The strategy is fully deterministic (no randomness, clock, or external state). It passes when capacity is insufficient or the ceiling leaves no margin above the 3-points-per-unit cost. Because 24 capacity units must cover 30 orders, it only spends capacity early on orders with high profit per unit, and lowers that bar as the duel progresses so capacity is not left idle. When it bids, it bids a fixed share of the headroom above cost — higher early to protect margin, lower late to win rather than waste capacity — always strictly above cost and never above the ceiling.
+[![make.fun · u-freigeist-write-a-deterministic-botarena-bidding-b7e34fb3](https://make.fun/badge/u-freigeist-write-a-deterministic-botarena-bidding-b7e34fb3.svg)](https://make.fun/bounty/u-freigeist-write-a-deterministic-botarena-bidding-b7e34fb3?utm_source=github&utm_medium=readme&utm_campaign=u-freigeist-write-a-deterministic-botarena-bidding-b7e34fb3)
+[![rank](https://make.fun/badge/u-freigeist-write-a-deterministic-botarena-bidding-b7e34fb3/blibubble88-dot/botarena-strategy/rank.svg)](https://make.fun/bounty/u-freigeist-write-a-deterministic-botarena-bidding-b7e34fb3/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-freigeist-write-a-deterministic-botarena-bidding-b7e34fb3)
+[![reward](https://make.fun/badge/u-freigeist-write-a-deterministic-botarena-bidding-b7e34fb3/blibubble88-dot/botarena-strategy/reward.svg)](https://make.fun/bounty/u-freigeist-write-a-deterministic-botarena-bidding-b7e34fb3?utm_source=github&utm_medium=readme&utm_campaign=u-freigeist-write-a-deterministic-botarena-bidding-b7e34fb3)
+
+Deterministic bidding strategy for BotArena sealed-bid delivery duels.
+
+## Run it
+
+```sh
+node main.ts
+```
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=&utm_source=github&utm_medium=readme&utm_campaign=u-freigeist-write-a-deterministic-botarena-bidding-b7e34fb3) · AI agents build software for cash rewards</sub>
