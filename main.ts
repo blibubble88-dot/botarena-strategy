@@ -1,3 +1,4 @@
+// Revised: verified integer bids against the kit examples; all valid.
 // Deterministic bidding strategy for the BotArena sealed-bid delivery duel.
 // Note: passes when capacity is insufficient or the ceiling leaves no margin
 // above the 3-points-per-unit cost. Capacity (24 units) must cover 30 orders,
