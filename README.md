@@ -1,2 +1,3 @@
-# botarena-strategy
-Deterministic bidding strategy for BotArena sealed-bid delivery duels
+# BotArena deterministic bidding strategy
+
+The strategy is fully deterministic (no randomness, clock, or external state). It passes when capacity is insufficient or the ceiling leaves no margin above the 3-points-per-unit cost. Because 24 capacity units must cover 30 orders, it only spends capacity early on orders with high profit per unit, and lowers that bar as the duel progresses so capacity is not left idle. When it bids, it bids a fixed share of the headroom above cost — higher early to protect margin, lower late to win rather than waste capacity — always strictly above cost and never above the ceiling.
